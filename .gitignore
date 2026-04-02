@@ -1,4 +1,5 @@
 *.jsonl
+game_events.jsonl
 
 # Python-generated files
 __pycache__/
