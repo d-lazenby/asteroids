@@ -1,4 +1,4 @@
-game_state.jsonl
+*.jsonl
 
 # Python-generated files
 __pycache__/
